@@ -52,10 +52,6 @@ npm run dev
 ```
 Runs on `http://localhost:5173`
 
-## Key decisions
-
-[Write 3-5 sentences here, in your own words: why Redis alongside Mongo instead of just Mongo counters, why JWT for auth, anything you'd do differently with more time. This is the part interviewers will actually ask about — make sure it's true to how you understand it.]
-
 ## Deployment
 
 - Backend: Render (Go web service)
